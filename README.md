@@ -1,10 +1,7 @@
 <h1 align="center">Hi, I'm darkspirer 👋</h1> <h3 align="center">Aspiring Ethical Hacker | Cybersecurity Enthusiast</h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Learning+Cybersecurity+every+day;Python+%7C+C%2B%2B+%7C+Networking;Working+towards+becoming+an+Ethical+hacker" alt="Typing SVG" /> </p>
-🎯 About Me
-🔐 I want to become an Ethical Hacker 
-🌱 Currently strengthening my foundations in networking, Python, and cybersecurity fundamentals
-💻 I document what I learn and push it here on GitHub
 
-🛠️ Skills
+
+## 🛠️ Skills
 
 ### Computer languages
 
@@ -14,13 +11,6 @@
 
 <p> <img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackaday&logoColor=white" alt="Cybersecurity"/> <img src="https://img.shields.io/badge/Networking-4A90E2?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/> </p>
 
-
-### 🏆 Certifications
-✅ Cisco Networking Academy — Introduction to Cybersecurity
-
-✅ Cisco Networking Academy — Python Essentials
-
-✅ Cisco Networking Academy — C++ Essentials 
 
 #### 📫 Connect with Me
 <p align="left">
